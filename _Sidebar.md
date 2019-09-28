@@ -1,1 +1,1 @@
-`<iframe src="https://discordapp.com/widget?id=589528220601286678&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>`
+Thanks for reading, if you have any issues please contact IceyyM8#0816 on Discord.
