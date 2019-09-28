@@ -1,6 +1,6 @@
 # IceBot 
-Ice Bot is a meme and fun bot with some moderation commands \n
-Ice bot uses Discord.js's master branch \n
+Ice Bot is a meme and fun bot with some moderation commands <br/>
+Ice bot uses Discord.js's master branch <br/>
 Ice bot is in an active development phase and is still being worked on.
 
 # Info
