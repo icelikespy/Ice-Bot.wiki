@@ -37,9 +37,9 @@ Thanks for reading and feel free to suggest anything in our discord!
 
 # License
 
-Released under the [ISC License](https://opensource.org/licenses/ISC) license. </br>
-**Copyright 2019, IceyyM8** </br>
-</br>
+Released under the [ISC License](https://opensource.org/licenses/ISC) license.<br/>
+**Copyright 2019, IceyyM8**<br/>
+<br/>
 Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.
-</br>
+<br/>
 Ice bot is named after the creator (IceyyM8)
