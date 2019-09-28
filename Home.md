@@ -5,7 +5,7 @@ Ice bot is in an active development phase and is still being worked on.
 
 # Info
 Written by IceyyM8
-The invite can be found here[here](https://discordapp.com/api/oauth2/authorize?client_id=479018256682713092&permissions=8&scope=bot)
+The invite can be found [here](https://discordapp.com/api/oauth2/authorize?client_id=479018256682713092&permissions=8&scope=bot)
 The support server can be found [here](https://discord.gg/25MdBSG)
 
 # Dependencies
