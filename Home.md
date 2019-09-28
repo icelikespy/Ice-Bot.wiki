@@ -1,0 +1,36 @@
+# IceBot 
+Ice Bot is a meme and fun bot with some moderation commands
+Ice bot uses Discord.js's master branch
+Ice bot is in an active development phase and is still being worked on.
+
+# Info
+Written by IceyyM8
+The invite can be found here[here](https://discordapp.com/api/oauth2/authorize?client_id=479018256682713092&permissions=8&scope=bot)
+The support server can be found [here](https://discord.gg/25MdBSG)
+
+# Dependencies
+All dependencies can be found in the package lock
+Please note this bot is written in discord.js so the master branch for the bot is needed.
+Simply download the bot and cd into the file location then use npm install.
+SQL is also required as commands and upcoming use and will use it.
+An alternate route is quick.db which is used in some commands and is much easier.
+I find it easier to work with quick.db with server id's for tables instead of sql, so this is also required.
+Finally the command handler is done by DJS-COMMANDS, this is a requirement as commands will not work without this!
+[Discord.js ](https://discord.js.org/#/docs/main/stable/general/welcome)
+[Discord ](https://discordapp.com/)
+[Quick.db](https://www.npmjs.com/package/quick.db)
+[djs-commands](https://www.npmjs.com/package/djs-commands)
+
+# Installation
+Please make sure you have the newest version of [node.js](https://nodejs.org/en/)
+You will need to make a config.json and supply the bot token, get the token on the [Discord Developer Page]
+(https://discordapp.com/developers/applications/)
+Finally after all dependencies and everything is installed simply type **node bot.js**
+The Invite link will be shown in console, simple as that!
+
+# Credits
+Credits to discord.js for being such a stable library
+Djs-commands for handling all commands
+The [discord.js discord](https://discordapp.com/invite/bRCvFy9) for small helps
+Visual studio code for being such a lovable IDE
+Thanks for reading and feel free to suggest anything in our discord!
